@@ -179,7 +179,7 @@ A warehouse needs to pack items into boxes that hold a fixed number of items. Ge
 
 items = int(input())
 capacity = int(input())
-boxes = (items + capacity - 1) // capacity
+boxes = (items + capacity - 1) 
 print(boxes)
  
 
