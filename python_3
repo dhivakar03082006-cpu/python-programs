@@ -141,4 +141,98 @@ else:
             break
     print("Prime Number" if is_prime else "Not Prime Number")
 
+10.n=input()
+r=""
+for ch in n:
+    a=ord(ch)
+    if a >= 97 and a<=122:
+        a=a-32
+        r=r+chr(a)
+    else:
+        r=r+ch
+
+print(r)
+
+11.number analytics
+ L,R =map(int, input().split())
+count3=0
+count5 =0
+total=0
+numbers=[]
+for i in range(L,R+1):
+    if i%3==0 and i % 5==0:
+        numbers.append(i)
+        total+=i
+    elif i%3== 0:
+        count3+=1
+    elif i % 5==0:
+        count5+=1
+print("Numbers:", *numbers)
+print("Count Divisible by 3 Only:", count3)
+print("Count Divisible by 5 Only:", count5)
+print("Sum Divisible by Both:", total)
+
+
+12.Magic number
+n = int(input())
+while n > 9:
+    s = 0
+    while n > 0:
+        d = n % 10
+        s = s + d
+        n = n // 10
+    n = s
+if n == 1:
+    print("Magic Number")
+else:
+    print("Not a Magic Number")
+
+13.digital 
+ n=input()
+s=0
+c=0
+if len(n)==6:
+    for i in n:
+        d=int(i)
+        s+=d
+        if d%2==0:
+            c+=1
+    if s%3==0 and n[0]!=n[-1] and c>=2:
+        print("Valid Transaction ID")
+    else:
+        print("Invalid Transaction ID")
+else:
+    print("Invalid Transaction ID")
+14.largest
+n = input()
+c = [0]*10
+for i in n:
+    d=int(i)
+    c[d]+=1
+for i in range(9,-1,-1):
+    if c[i]>1:
+        print(i)
+        break
+else:
+    print(-1)
+
+15.pass
+n = input()
+if len(n)!=4:
+    print("Weak PIN")
+else:
+    a=int(n[0])
+    b=int(n[1])
+    c=int(n[2])
+    d=int(n[3])
+    if a==b == c == d:
+        print("Weak PIN")
+    elif a+b ==c+d:
+        print("Weak PIN")
+    elif a% 2==b% 2==c % 2==d % 2:
+        print("Weak PIN")
+    else:
+        print("Secure PIN")
+
+
 
